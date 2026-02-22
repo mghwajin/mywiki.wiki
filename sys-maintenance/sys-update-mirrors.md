@@ -51,7 +51,7 @@ Arch packages are updated on a frequent and unscheduled rolling-release basis. Y
 
 4. The system will notify you once the new Arch `mirrorlist` has been generated. **Save** to apply the configuration changes.
    
-   [reflector-simple-2]: ../../images/reflector-simple-2.png
+   [reflector-simple-2]: ./images/reflector-simple-2.png
    ![New mirrorlist output from `reflector-simple` listing 20 U.S. mirrors ranked by speed.][reflector-simple-2]
 
 5. **Refresh the system** to sync the newly obtained mirrors with the Arch package databases:
