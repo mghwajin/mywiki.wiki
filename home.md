@@ -2,12 +2,10 @@
 Wiki homepage
 ---
 
-[eos-logo]: https://github.com/mghwajin/mywiki/blob/main/images/endeavouros-logo-text-dark.svg
+[eos-logo]: ../images/endeavouros-logo-text-dark.svg
 ![Endeavour OS logo and text for a dark background][eos-logo]
 
----
-
-### Directory
+## Directory
 
 [README][readme] 
 
@@ -33,7 +31,7 @@ Wiki homepage
 | [Change login background](tools-login-bg) | `slick-greeter, nano` |
 | [Copy cursor screen selection](tools-cursor-select) | `xfce4-screenshooter` |
 | [Enable `cron` scheduler](tools-enable-cron) | `timeshift, cron, systemctl` |
-| [`git clone` usage](tools-git-clone) | `git, git clone, cd` |
+| [`git clone` to a location](tools-git-clone) | `git, git clone, cd` |
 
 ---
 
