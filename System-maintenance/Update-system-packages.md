@@ -75,7 +75,7 @@ To update the system's native and AUR packages, run:
 yay
 ```
 > [!IMPORTANT]\
-> It is recommended to run `yay` every 1-2 weeks. \
+> It is recommended to run `yay` every 1-2 weeks. 
 
 The terminal will list the packages available to upgrade and may ask for the user to select:
   1. Which package provider should be used (where to download files from)
