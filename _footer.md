@@ -1,5 +1,5 @@
 <!--------------------------------------------->
 
-[Top of page](#) | [README](https://github.com/mghwajin/mywiki/blob/main/README.md)
+[Top of page](#) | [README](https://github.com/redzhift/mywiki/blob/main/README.md)
 
 <!--------------------------------------------->

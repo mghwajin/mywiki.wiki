@@ -28,8 +28,8 @@ Through various terminal commands, users can upgrade essential packages, obtain 
 - [Wiki homepage][wiki] 
 
 <!-- links -->
-[readme]: https://github.com/mghwajin/mywiki/blob/main/README.md
-[wiki]: https://github.com/mghwajin/mywiki/wiki
+[readme]: https://github.com/redzhift/mywiki/blob/main/README.md
+[wiki]: https://github.com/redzhift/mywiki/wiki
 
 
 ### System maintenance
